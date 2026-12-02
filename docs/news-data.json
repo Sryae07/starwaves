@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T17:13:27.754264+00:00",
+ "generated_at": "2026-12-02T20:08:21.942997+00:00",
  "games": [
   {
    "key": "hsr",
@@ -54,133 +54,169 @@
  ],
  "items": [
   {
-   "id": "genshin-79934083",
+   "id": "genshin-79935676",
    "game": "genshin",
-   "title": "求 大 佬 带我打个 BOSS 谢谢谢谢",
+   "title": "歪到恰斯卡的第四天",
    "summary": "",
-   "url": "https://www.miyoushe.com/ys/article/79934083",
-   "cover": "",
-   "published_at": "2026-12-02T17:13:17+00:00",
+   "url": "https://www.miyoushe.com/ys/article/79935676",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/03/401107087/cf54e6a3975762c89afb30aaf1242771_782177253710192910.jpg",
+   "published_at": "2026-12-02T20:07:13+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
   },
   {
-   "id": "genshin-79934081",
+   "id": "genshin-79935675",
    "game": "genshin",
-   "title": "无标题",
-   "summary": "有没有大佬一起玩",
-   "url": "https://www.miyoushe.com/ys/article/79934081",
-   "cover": "",
-   "published_at": "2026-12-02T17:13:10+00:00",
+   "title": "萌德人",
+   "summary": "好萌",
+   "url": "https://www.miyoushe.com/ys/article/79935675",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/03/290381703/a2067c5719dd5d64af86d637c6ebd8e9_8963630814083482397.png",
+   "published_at": "2026-12-02T20:07:10+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
   },
   {
-   "id": "genshin-79934080",
+   "id": "genshin-79935648",
    "game": "genshin",
-   "title": "无标题",
-   "summary": "米哈游，你告诉我这是什么东西",
-   "url": "https://www.miyoushe.com/ys/article/79934080",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/03/431549424/4f011a8a73c1f97aa6a0233b23cd14c3_1524840427379387690.jpg",
-   "published_at": "2026-12-02T17:13:09+00:00",
+   "title": "打深渊",
+   "summary": "呃啊，58级打不过第十二间怎么办啊 求一个我能用的配队",
+   "url": "https://www.miyoushe.com/ys/article/79935648",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/03/378433509/4a5a35f96e53646a360ae2663e5106f4_5938792767124671895.jpg",
+   "published_at": "2026-12-02T20:01:03+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
   },
   {
-   "id": "hi3-79934074",
+   "id": "hi3-79935625",
    "game": "hi3",
    "title": "无标题",
-   "summary": "请问各位，我的创作者申请快两周多了，怎么还没通过？",
-   "url": "https://www.miyoushe.com/bh3/article/79934074",
+   "summary": "不是的！……终焉之茧不一样……只有终焉之茧不一样——！😡 终焉之茧……和任何人都不一样。😌 因为终焉之茧的名字……很好听。念起来就会让我很有安全感。那是这世上最圣洁的旋律……我不想省略。🤗 终焉之茧是崩3宇宙真正的神明。祂选中了这个地方，点燃深埋地底的火种，荒芜之地就有了跳舞的心",
+   "url": "https://www.miyoushe.com/bh3/article/79935625",
    "cover": "",
-   "published_at": "2026-12-02T17:12:43+00:00",
+   "published_at": "2026-12-02T19:57:13+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
   },
   {
-   "id": "genshin-79934022",
+   "id": "genshin-79935621",
    "game": "genshin",
-   "title": "水",
-   "summary": "水",
-   "url": "https://www.miyoushe.com/ys/article/79934022",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/401009147/abcc1acaa6f9bd01a77d19a03dfa9bc0_2280279708820583603.jpg",
-   "published_at": "2026-12-02T17:09:55+00:00",
+   "title": "天天熬夜",
+   "summary": "一定是谁动了我的底层代码",
+   "url": "https://www.miyoushe.com/ys/article/79935621",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/03/469824393/a2b289dcff324a241ade8aef199e3e1a_4362398505029709165.jpg",
+   "published_at": "2026-12-02T19:56:01+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
   },
   {
-   "id": "genshin-79934009",
+   "id": "genshin-79935601",
    "game": "genshin",
-   "title": "哎吔，牢死我了",
-   "summary": "什么叫我水火岩里唯一能掏出来的靠谱的C是香菱（ 可莉还没刷风起套，夜兰和行秋确实很强但不能独当一面（好吧其实香菱也独木难支但真的是矮个里拔高个了），娜维娅带着莫娜班尼特五郎凹了几十把才擦线过那个神秘岩盾机器，烟绯当时花了不少力气培养但是底子还是太薄了，胡桃缺少XP加持所以练度不高",
-   "url": "https://www.miyoushe.com/ys/article/79934009",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/03/290632428/b0850c870ef8780d08b91a00fadc3b8c_202323333441471416.jpg",
-   "published_at": "2026-12-02T17:09:13+00:00",
+   "title": "这是天理？",
+   "summary": "",
+   "url": "https://www.miyoushe.com/ys/article/79935601",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/03/83559091/0a40c290c6d2907965a719353ee0c2e9_9147190933307331296.jpg",
+   "published_at": "2026-12-02T19:48:15+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
   },
   {
-   "id": "hi3-79933976",
+   "id": "zzz-79935596",
+   "game": "zzz",
+   "title": "「启幕编演：骑士初临」部分羁绊命名的修改说明",
+   "summary": "亲爱的绳匠： 近日，我们关注到绳匠们对「启幕编演：骑士初临」玩法中，部分羁绊的命名与设计表达了关切与不满，该效果的设计初衷是希望能够提供更丰富的战斗体验。 由于考虑不周给绳匠带来的不适，我们",
+   "url": "https://www.miyoushe.com/zzz/article/79935596",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/03/152039148/845b7970f4e5dfa9cb230b2b5bd815aa_361633363003393154.png",
+   "published_at": "2026-12-02T19:47:08+00:00",
+   "source": "米游社",
+   "category": "官方",
+   "official": true
+  },
+  {
+   "id": "bh2-79935358",
+   "game": "bh2",
+   "title": "问下，每日刷体力是在哪弄？",
+   "summary": "我有点好奇",
+   "url": "https://www.miyoushe.com/bh2/article/79935358",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/03/308330233/538d011bd1f7869d19e11d10a72d6ef0_6871691045247015129.jpg",
+   "published_at": "2026-12-02T19:11:20+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
+   "id": "hi3-79935274",
    "game": "hi3",
-   "title": "为什么偷偷准备礼物会有ntr的感觉啊笑死我了",
-   "summary": "爷看起来呆呆的，真可爱 对的，女友带着三人一狗（甚至还有一位贵族大小姐）偷偷在家里打扫卫生…… 并且没让爷看出破绽（ 哈哈哈哈 寻梦者好帅啊，",
-   "url": "https://www.miyoushe.com/bh3/article/79933976",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/72723790/efcdac6a2f105b2b043473252ee27499_19259236090270920.jpg",
-   "published_at": "2026-12-02T17:06:55+00:00",
+   "title": "早安",
+   "summary": "今天是12月3日（周四） 早安各位舰长/开拓者/水怪/因缘师/绳匠 你翻到一本旧的笔记本，上面记着某年某月的计划。那些计划的旁边打着勾、画着叉——你看着那些标记，看见过去的自己在认真地一笔一划。早安。",
+   "url": "https://www.miyoushe.com/bh3/article/79935274",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/29/436474257/da755c3f610d323898cfd13ce43fd116_5169490577980790136.png",
+   "published_at": "2026-12-02T19:00:15+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
   },
   {
-   "id": "genshin-79933959",
+   "id": "genshin-79935100",
    "game": "genshin",
-   "title": "圣遗物副本已经成为过去式",
-   "summary": "我说个爆论，圣遗物副本已经没有必要刷了，每期只需要刷满幽境危战就行，因为圣遗物副本本身就难出货，主c身上头，杯子，沙漏几乎都是自定义出来的，而辅助的圣遗物要求就少很多，容易出，还可以三合一，圣遗物副本刷一年0提升是会发生的事情，与其刷圣遗物，不如去养角色，现在能碰圣遗物副本的情况",
-   "url": "https://www.miyoushe.com/ys/article/79933959",
+   "title": "月谕牌互换",
+   "summary": "月谕换牌，多女祭司，恋人 换女皇，战车，力量，隐者，死神，节制，月亮，审批，世界",
+   "url": "https://www.miyoushe.com/ys/article/79935100",
    "cover": "",
-   "published_at": "2026-12-02T17:05:58+00:00",
+   "published_at": "2026-12-02T18:39:23+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
   },
   {
-   "id": "genshin-79933953",
-   "game": "genshin",
-   "title": "以前打剧诗总是把强力角色留到最后",
-   "summary": "这期发现除了前两间，每间都有强力角色",
-   "url": "https://www.miyoushe.com/ys/article/79933953",
-   "cover": "",
-   "published_at": "2026-12-02T17:05:44+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
-   "id": "hi3-79933929",
+   "id": "hi3-79934957",
    "game": "hi3",
-   "title": "无标题",
-   "summary": "其他同人文的伙伴在弄创作者审核时，等了几天啊？",
-   "url": "https://www.miyoushe.com/bh3/article/79933929",
-   "cover": "",
-   "published_at": "2026-12-02T17:04:10+00:00",
+   "title": "这一年习惯四点睡11点起好几个月了，该怎么调回正常作息？",
+   "summary": "以前12点50睡9点起",
+   "url": "https://www.miyoushe.com/bh3/article/79934957",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/03/443149955/0156daf84f8a5306b5676a204977978c_1925690681038584053.gif",
+   "published_at": "2026-12-02T18:19:51+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
   },
   {
-   "id": "hi3-79933918",
+   "id": "hi3-79934853",
    "game": "hi3",
-   "title": "帕朵的圣痕怎么养？",
-   "summary": "其实已经86级了，但是对圣痕一窍不通，喜欢帕朵于是拉到sss然后锻了圣痕兑了专武，想知道圣痕词缀选什么",
-   "url": "https://www.miyoushe.com/bh3/article/79933918",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/03/311017945/f54482eb0e36ff5b506b9ea85c866805_8057258809301277646.jpg",
-   "published_at": "2026-12-02T17:03:21+00:00",
+   "title": "这个人画画 人一阵鬼一阵的",
+   "summary": "我的笔会自己出现在我手里🫠别管了。画吧。",
+   "url": "https://www.miyoushe.com/bh3/article/79934853",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/03/344435396/1e42e2597f9cbe835ae0e0e149550e9d_8057718478580944704.png",
+   "published_at": "2026-12-02T18:09:50+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
+   "id": "hi3-79934779",
+   "game": "hi3",
+   "title": "可爱小薇",
+   "summary": "",
+   "url": "https://www.miyoushe.com/bh3/article/79934779",
+   "cover": "",
+   "published_at": "2026-12-02T18:02:52+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
+   "id": "tot-79934745",
+   "game": "tot",
+   "title": "莫弈萌萌的",
+   "summary": "os：果咩那塞，但是我画的时候头发真的是银色的orz 水平翻转，我输了orz",
+   "url": "https://www.miyoushe.com/wd/article/79934745",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/03/322267600/61c4db23e683a64edff50654b44f2094_6213940941910394462.jpg",
+   "published_at": "2026-12-02T18:00:41+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
@@ -198,42 +234,6 @@
    "official": false
   },
   {
-   "id": "hi3-79933709",
-   "game": "hi3",
-   "title": "又忘了",
-   "summary": "四舍五入估计有十来抽了吧……",
-   "url": "https://www.miyoushe.com/bh3/article/79933709",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/03/349952268/25256bea44bb9e3d7bac230b42992f96_2404625864215224460.jpg",
-   "published_at": "2026-12-02T16:53:41+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
-   "id": "hi3-79933668",
-   "game": "hi3",
-   "title": "每日一遍",
-   "summary": "我永远喜欢梅比乌斯",
-   "url": "https://www.miyoushe.com/bh3/article/79933668",
-   "cover": "",
-   "published_at": "2026-12-02T16:51:25+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
-   "id": "genshin-79933655",
-   "game": "genshin",
-   "title": "有无交换",
-   "summary": "",
-   "url": "https://www.miyoushe.com/ys/article/79933655",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/03/396854665/ea7e47dfe5d99bf69d90a9171fbae29c_883149368726860724.jpg",
-   "published_at": "2026-12-02T16:51:00+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
    "id": "hi3-79933359",
    "game": "hi3",
    "title": "水",
@@ -246,13 +246,25 @@
    "official": false
   },
   {
-   "id": "genshin-79932558",
-   "game": "genshin",
-   "title": "想问问神里绫人目前最强配队是什么呀",
-   "summary": "不考虑抽数绫人主c的情况下该怎么配对",
-   "url": "https://www.miyoushe.com/ys/article/79932558",
-   "cover": "",
-   "published_at": "2026-12-02T16:10:51+00:00",
+   "id": "hi3-79931905",
+   "game": "hi3",
+   "title": "晚安",
+   "summary": "今天雾挺大",
+   "url": "https://www.miyoushe.com/bh3/article/79931905",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/431219145/ad7e02a9ac5ba728d5fbbf251e514e9d_2757457683750035586.jpg",
+   "published_at": "2026-12-02T15:58:55+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
+   "id": "hi3-79931553",
+   "game": "hi3",
+   "title": "雨我无瓜",
+   "summary": "大家晚上好晚安啦氵贴第408天 昨天学校开始查头发 从两个星期前就开始放假消息 我一个星期前剃的头发 依旧是三毫卡池",
+   "url": "https://www.miyoushe.com/bh3/article/79931553",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/339608283/769f19744a15caaa0266f013e1664c7c_4720019610805040015.jpg",
+   "published_at": "2026-12-02T15:48:06+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
@@ -265,42 +277,6 @@
    "url": "https://www.miyoushe.com/bh2/article/79930604",
    "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/372459872/b0b5316f47e06be797d7f1aedb650f6d_2875023993956640432.jpg",
    "published_at": "2026-12-02T15:20:13+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
-   "id": "genshin-79929484",
-   "game": "genshin",
-   "title": "月谕圣牌交换",
-   "summary": "多皇帝和正义，求好心人和我换一下",
-   "url": "https://www.miyoushe.com/ys/article/79929484",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/279814060/145af8b693d9cf97f7db85c4679485f0_5566627798467282554.jpg",
-   "published_at": "2026-12-02T14:46:06+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
-   "id": "genshin-79929412",
-   "game": "genshin",
-   "title": "恋与提瓦特",
-   "summary": "寻老年人…谈黄昏恋",
-   "url": "https://www.miyoushe.com/ys/article/79929412",
-   "cover": "",
-   "published_at": "2026-12-02T14:43:59+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
-   "id": "hi3-79928511",
-   "game": "hi3",
-   "title": "关于因缘精灵的琪亚娜",
-   "summary": "这四张文本真的就是只有舰长才看得懂吧 这真的算彩蛋吗？或者说，伏笔？",
-   "url": "https://www.miyoushe.com/bh3/article/79928511",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/293048334/e17074ac512493bf35c05be87d419539_3390625618692539988.jpg",
-   "published_at": "2026-12-02T14:15:37+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
@@ -330,18 +306,6 @@
    "official": false
   },
   {
-   "id": "genshin-79926620",
-   "game": "genshin",
-   "title": "体感最好的一次旅行",
-   "summary": "穷穷～",
-   "url": "https://www.miyoushe.com/ys/article/79926620",
-   "cover": "",
-   "published_at": "2026-12-02T13:11:13+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
    "id": "gcores-12a67386710abeab",
    "game": "gcores",
    "title": "30年，狼叔攒下了十个问题，问玩家也问自己 | 中国单机游戏30年-免费回（上）",
@@ -366,13 +330,37 @@
    "official": false
   },
   {
-   "id": "hi3-79925222",
+   "id": "hi3-79925666",
    "game": "hi3",
-   "title": "【记录帖】2026.11.30深渊",
-   "summary": "量子流形高级区红莲元素天469虚数神骸*神秘主义（虚数牛） 寻爱希1853分 寻1353爱1279希1264",
-   "url": "https://www.miyoushe.com/bh3/article/79925222",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/405761359/194749989d79b437ff75124141fb0b63_1097656672899041334.png",
-   "published_at": "2026-12-02T12:16:27+00:00",
+   "title": "ss希娜s0+1寻希ss+1瑟轻取官服红莲影星八重霞787分",
+   "summary": "大家好呀，这里是残月 这次带来的是超弦空间官服564扰动红莲影星天BOSS八重霞的流程 配置 神寻s0+1面板1528 星希s0+1面板1528 瑟",
+   "url": "https://www.miyoushe.com/bh3/article/79925666",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/11956740/377d570da1c8c2c0a6d227bc03614a09_1406823705098377617.jpg",
+   "published_at": "2026-12-02T12:33:57+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
+   "id": "hi3-79925424",
+   "game": "hi3",
+   "title": "无标题",
+   "summary": "时序的强化物器技是不是只有在开环期间能用？为啥我没开环也能用？（副C）",
+   "url": "https://www.miyoushe.com/bh3/article/79925424",
+   "cover": "",
+   "published_at": "2026-12-02T12:24:03+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
+   "id": "genshin-79924549",
+   "game": "genshin",
+   "title": "无标题",
+   "summary": "11兹白带防御头还是双爆头呢",
+   "url": "https://www.miyoushe.com/ys/article/79924549",
+   "cover": "",
+   "published_at": "2026-12-02T11:49:54+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
@@ -388,18 +376,6 @@
    "source": "米游社",
    "category": "社区",
    "official": false
-  },
-  {
-   "id": "hsr-79923285",
-   "game": "hsr",
-   "title": "【2026年12月2日】账号封禁公示",
-   "summary": "亲爱的开拓者： 近期列车组发现，有部分开拓者使用破坏游戏平衡性的外挂软件，并在玩家社群进行传播。 根据《米哈游游戏使用许可及服务协议》规定：“用户不得制作、发布、传播、使用任何形式的妨碍游戏",
-   "url": "https://www.miyoushe.com/hsr/article/79923285",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/288909603/6e932c3c4dcfadccb17635c191165f2f_214571662203583640.png",
-   "published_at": "2026-12-02T11:00:11+00:00",
-   "source": "米游社",
-   "category": "官方",
-   "official": true
   },
   {
    "id": "yystv-aa1b751078b476e3",
@@ -435,6 +411,18 @@
    "published_at": "2026-12-02T10:00:00+00:00",
    "source": "机核",
    "category": "资讯",
+   "official": false
+  },
+  {
+   "id": "genshin-79921649",
+   "game": "genshin",
+   "title": "多一张圣职者，有人来交换么",
+   "summary": "",
+   "url": "https://www.miyoushe.com/ys/article/79921649",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/192620911/8c91be649746b3fa34c44d2e7952be24_8623096553244894393.jpg",
+   "published_at": "2026-12-02T09:47:09+00:00",
+   "source": "米游社",
+   "category": "社区",
    "official": false
   },
   {
@@ -498,42 +486,6 @@
    "official": false
   },
   {
-   "id": "genshin-79918399",
-   "game": "genshin",
-   "title": "无标题",
-   "summary": "蹲个满命大佬， 我天天在线，材料随便采",
-   "url": "https://www.miyoushe.com/ys/article/79918399",
-   "cover": "",
-   "published_at": "2026-12-02T07:35:54+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
-   "id": "hi3-79917140",
-   "game": "hi3",
-   "title": "紫色也好看捏w",
-   "summary": "就是感觉缺了点什么）Y",
-   "url": "https://www.miyoushe.com/bh3/article/79917140",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/412710441/2e838dc55477182fc570eb833c1ef35a_2853555555075324796.jpg",
-   "published_at": "2026-12-02T06:52:55+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
-   "id": "genshin-79917098",
-   "game": "genshin",
-   "title": "本鲸的关注数到上限了，先道个歉",
-   "summary": "先说正事：本鲸的关注上限是 2000，现在卡在 1997，只剩 3 个空位了。 这 3 个位置，本鲸想留给刚关注我的新朋友、还有平常在帖子里跟本鲸说话的人。老早就互关、后来又不怎么来往的，本鲸会挑几",
-   "url": "https://www.miyoushe.com/ys/article/79917098",
-   "cover": "",
-   "published_at": "2026-12-02T06:51:20+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
    "id": "gcores-9a7f31da4b40a4d1",
    "game": "gcores",
    "title": "《毒液突击队》全新免费的“灾变更新”现已推出",
@@ -568,18 +520,6 @@
    "source": "米游社",
    "category": "社区",
    "official": false
-  },
-  {
-   "id": "zzz-79913149",
-   "game": "zzz",
-   "title": "布后花絮丨梦游布",
-   "summary": "愿罗斯凯利法荣光永存！ —— 欢迎来到罗斯凯利法！——",
-   "url": "https://www.miyoushe.com/zzz/article/79913149",
-   "cover": "",
-   "published_at": "2026-12-02T04:45:11+00:00",
-   "source": "米游社",
-   "category": "官方",
-   "official": true
   },
   {
    "id": "gcores-ba376748941c7733",
@@ -618,16 +558,28 @@
    "official": true
   },
   {
-   "id": "bh2-79911602",
-   "game": "bh2",
-   "title": "《诸天团的奇妙冒险》第一部分（57）",
-   "summary": "第51章： 王宫门前，天降机械异兆 荒原硝烟尽数散尽，被黑暗禁锢千年的冰晶星终于迎来彻底澄澈的天光。 暖煦的日光铺满满目疮痍的大地，烘干了满地血痕与暗黑残渍，驱散了盘踞星域千年的阴冷死寂。随风飘荡的崩",
-   "url": "https://www.miyoushe.com/bh2/article/79911602",
-   "cover": "",
-   "published_at": "2026-12-02T04:01:14+00:00",
+   "id": "zzz-79911563",
+   "game": "zzz",
+   "title": "添加Z宝使用调频统计工具！还有版本福利等你来领！",
+   "summary": "「绳匠绳匠！调频统计工具现已上线，添加Z宝即可前往小程序使用工具，查看调频记录啦！」 >>>点击添加Z宝<<< 「除此之外，3.4版本上线后，已完成账号绑定验证的绳匠，可再次领取",
+   "url": "https://www.miyoushe.com/zzz/article/79911563",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/152039148/429b962564bcd8f4d2a40fdb9be30576_7022936952615968200.png",
+   "published_at": "2026-12-02T04:00:17+00:00",
    "source": "米游社",
-   "category": "社区",
-   "official": false
+   "category": "官方",
+   "official": true
+  },
+  {
+   "id": "zzz-79911559",
+   "game": "zzz",
+   "title": "邦布们的说明书丨「帕姆」",
+   "summary": "「都让开！前方的以骸都听好了——」 「今天这片区域，由『帕姆』承包清扫帕！」 —— 欢迎来到罗斯凯利法！——",
+   "url": "https://www.miyoushe.com/zzz/article/79911559",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/152039148/b643bee9f70b32745e731fb11d49fee8_3252187240524077749.jpg",
+   "published_at": "2026-12-02T04:00:16+00:00",
+   "source": "米游社",
+   "category": "官方",
+   "official": true
   },
   {
    "id": "gcores-9847611d7833d1a8",
@@ -663,30 +615,6 @@
    "published_at": "2026-12-02T03:45:04+00:00",
    "source": "机核",
    "category": "资讯",
-   "official": false
-  },
-  {
-   "id": "zzz-79910445",
-   "game": "zzz",
-   "title": "《绝区零》3.4版本「长日终尽」现已上线！",
-   "summary": "—— 欢迎来到罗斯凯利法！——",
-   "url": "https://www.miyoushe.com/zzz/article/79910445",
-   "cover": "",
-   "published_at": "2026-12-02T03:30:09+00:00",
-   "source": "米游社",
-   "category": "官方",
-   "official": true
-  },
-  {
-   "id": "genshin-79910223",
-   "game": "genshin",
-   "title": "哎",
-   "summary": "好懒啊…新地图都没有动力…好想过那种跟在别人屁股后头捡宝箱的日子啊…只需要吃尾气就行了 可惜做过的承诺没有一个人守信",
-   "url": "https://www.miyoushe.com/ys/article/79910223",
-   "cover": "",
-   "published_at": "2026-12-02T03:23:17+00:00",
-   "source": "米游社",
-   "category": "社区",
    "official": false
   },
   {
@@ -738,18 +666,6 @@
    "official": false
   },
   {
-   "id": "bh2-79909412",
-   "game": "bh2",
-   "title": "无标题",
-   "summary": "玩圣诞狙辉火圣痕怎么点啊，看节奏榜好像还没更新到辉火",
-   "url": "https://www.miyoushe.com/bh2/article/79909412",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/321847701/060033bee3f919b86149c91c3754e2a0_4395506582319794418.jpg",
-   "published_at": "2026-12-02T02:58:43+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
    "id": "gcores-714847bd1d92981b",
    "game": "gcores",
    "title": "Steam周销量排行榜:《赛博朋克2077》登顶|2026年11月第4周",
@@ -786,18 +702,6 @@
    "official": false
   },
   {
-   "id": "genshin-79906448",
-   "game": "genshin",
-   "title": "全00打桩DPS对比",
-   "summary": "预计DPS： 阿蕾奇诺10万 法尔伽 11万 玛薇卡 12万 奈芙尔 13万 菲林斯 14万 丝柯克 15万 兹白 16万 薇斯纳 17万 米提亚 18万 （假设加入杜林和冰神，法尔伽薇斯纳米提亚应该还能再提1万）",
-   "url": "https://www.miyoushe.com/ys/article/79906448",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/161606357/18b74f370c4304a8e8e485c87f69e88c_6020253901490143264.jpg",
-   "published_at": "2026-12-02T01:03:01+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
    "id": "gcores-f3a6ef9dcfedf01a",
    "game": "gcores",
    "title": "悬疑冒险游戏《流光罪影：KILLUMINATE》确定于2027年秋季发售",
@@ -822,6 +726,66 @@
    "official": false
   },
   {
+   "id": "zzz-79905564",
+   "game": "zzz",
+   "title": "3.4版本已知问题及游戏优化说明（12月3日更新）",
+   "summary": "亲爱的绳匠： 为降低空洞异常波动带来的影响，我们始终坚持倾听各位的反馈，及时响应并处理已经发现的各类问题，为各位在新艾利都的日常生活保驾护航。 【已知问题】 12月2日 • 已知在运行内存",
+   "url": "https://www.miyoushe.com/zzz/article/79905564",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/378227984/c8c53b18b65d1a9a97afe7479c28db99_8979878530468749026.png",
+   "published_at": "2026-12-02T00:03:54+00:00",
+   "source": "米游社",
+   "category": "官方",
+   "official": true
+  },
+  {
+   "id": "zzz-79904838",
+   "game": "zzz",
+   "title": "3.4版本「长日终尽」更新公告",
+   "summary": "亲爱的绳匠： 以下是3.4版本——「长日终尽」的更新与补偿内容。 【更新开始时间】 2026/12/02 06:00 预计5个小时完成。 【补偿说明】 • 停服更新补偿 补偿内容：菲林*",
+   "url": "https://www.miyoushe.com/zzz/article/79904838",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/01/152039148/400f86d5fab0f654d1cbe0e37eb2e791_7015211463329461072.png",
+   "published_at": "2026-12-01T23:00:13+00:00",
+   "source": "米游社",
+   "category": "官方",
+   "official": true
+  },
+  {
+   "id": "genshin-79903852",
+   "game": "genshin",
+   "title": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "summary": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "url": "https://www.miyoushe.com/ys/article/79903852",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/310567811/ca4803446c92e550ca4b183e08ccd86e_733436358512396076.png",
+   "published_at": "2026-12-01T20:02:22+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
+   "id": "genshin-79903832",
+   "game": "genshin",
+   "title": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "summary": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "url": "https://www.miyoushe.com/ys/article/79903832",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/310567811/2261c74171b451a140f9652a033f1dd1_49647655434880720.jpg",
+   "published_at": "2026-12-01T20:00:04+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
+   "id": "hi3-79903743",
+   "game": "hi3",
+   "title": "无标题",
+   "summary": "我所在意的一切突然都变得好痛苦 揣着笔就好想吐但是怎么都不舍得放下 为什么这样",
+   "url": "https://www.miyoushe.com/bh3/article/79903743",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/344435396/21ce7fdb413a0a0c749cefb58caa6a78_7977903638979274803.jpg",
+   "published_at": "2026-12-01T19:39:53+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
    "id": "bh2-79902854",
    "game": "bh2",
    "title": "卡关卡到崩溃！一代号求角色培养指点",
@@ -834,25 +798,13 @@
    "official": false
   },
   {
-   "id": "hi3-79902794",
+   "id": "hi3-79902443",
    "game": "hi3",
-   "title": "ss希娜s0¹寻s0²希ss¹薇轻取官服寂灭八重霞706分",
-   "summary": "大家好呀，这里是残月 这次带来的是超弦空间官服605扰动寂灭影星天BOSS八重霞的流程 配置 神寻s0+1面板1570 星希s0+2面板1574 薇",
-   "url": "https://www.miyoushe.com/bh3/article/79902794",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/01/11956740/4a28537648b17671e863a025fb6a05fa_5188008387542655635.jpg",
-   "published_at": "2026-12-01T17:31:19+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
-   "id": "hi3-79902190",
-   "game": "hi3",
-   "title": "无标题",
-   "summary": "薪炎的圣痕现在是不是还没法打造啊，要怎么获得啊？",
-   "url": "https://www.miyoushe.com/bh3/article/79902190",
-   "cover": "",
-   "published_at": "2026-12-01T16:52:02+00:00",
+   "title": "没有运营，全是运✔",
+   "summary": "那么多天总算凑齐一把。太吃运气了，要专属还要三级包",
+   "url": "https://www.miyoushe.com/bh3/article/79902443",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/5282337/b7993b71f31a5912f50b6a160865ab7d_1017701080669838407.jpg",
+   "published_at": "2026-12-01T17:06:19+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
@@ -865,18 +817,6 @@
    "url": "https://www.miyoushe.com/wd/article/79902127",
    "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/02/332050543/151e8f48e38aebc6500781ab5e3e9ae6_8462391833342527839.jpg",
    "published_at": "2026-12-01T16:49:05+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
-   "id": "hi3-79901769",
-   "game": "hi3",
-   "title": "每日一遍",
-   "summary": "我永远喜欢梅比乌斯",
-   "url": "https://www.miyoushe.com/bh3/article/79901769",
-   "cover": "",
-   "published_at": "2026-12-01T16:31:35+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
@@ -1014,30 +954,6 @@
    "official": false
   },
   {
-   "id": "zzz-79890594",
-   "game": "zzz",
-   "title": "时装[挽昼 • 晴夜闲游]，12月2日即将上线！",
-   "summary": "—— 欢迎来到罗斯凯利法！——",
-   "url": "https://www.miyoushe.com/zzz/article/79890594",
-   "cover": "",
-   "published_at": "2026-12-01T10:15:08+00:00",
-   "source": "米游社",
-   "category": "官方",
-   "official": true
-  },
-  {
-   "id": "zzz-79890219",
-   "game": "zzz",
-   "title": "时装[知更鸟 • 银河律动]，12月2日即将上线！",
-   "summary": "—— 欢迎来到罗斯凯利法！——",
-   "url": "https://www.miyoushe.com/zzz/article/79890219",
-   "cover": "",
-   "published_at": "2026-12-01T10:00:12+00:00",
-   "source": "米游社",
-   "category": "官方",
-   "official": true
-  },
-  {
    "id": "hsr-79890215",
    "game": "hsr",
    "title": "【工具更新】「虚构叙事•虚事成理」阵容推荐现已更新",
@@ -1110,6 +1026,18 @@
    "official": false
   },
   {
+   "id": "zzz-79886909",
+   "game": "zzz",
+   "title": "「特别访客」活动说明",
+   "summary": "【活动时间】 3.4版本更新后 ~ 2027/02/24 05:59 【活动奖励】 【参与条件】 绳网等级≥5级，完成主线序章「兔与绳」并解锁「活动」功能后即可参与。 【活动说",
+   "url": "https://www.miyoushe.com/zzz/article/79886909",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/01/152039148/102a66a5b1acb67295aa9e4eabfd6ca3_6624789427474602368.png",
+   "published_at": "2026-12-01T08:00:09+00:00",
+   "source": "米游社",
+   "category": "官方",
+   "official": true
+  },
+  {
    "id": "yystv-f66bd5c4ba3d7d1d",
    "game": "yystv",
    "title": "米哈游为什么要做一款治愈的“慢生活”游戏？对话《星布谷地》团队",
@@ -1119,18 +1047,6 @@
    "published_at": "2026-12-01T08:00:00+00:00",
    "source": "游研社",
    "category": "资讯",
-   "official": false
-  },
-  {
-   "id": "tot-79885391",
-   "game": "tot",
-   "title": "无标题",
-   "summary": "小彦生日快乐呀，要与华生小姐们长长久久呀",
-   "url": "https://www.miyoushe.com/wd/article/79885391",
-   "cover": "",
-   "published_at": "2026-12-01T07:09:42+00:00",
-   "source": "米游社",
-   "category": "社区",
    "official": false
   },
   {
@@ -1156,18 +1072,6 @@
    "source": "米游社",
    "category": "社区",
    "official": false
-  },
-  {
-   "id": "zzz-79883274",
-   "game": "zzz",
-   "title": "丽都修葺漫谈Vol.17丨全新玩法与系统优化篇",
-   "summary": "绳匠们好！ 本期为大家带来的是3.4版本的全新玩法与系统优化情报，一起来看看吧！",
-   "url": "https://www.miyoushe.com/zzz/article/79883274",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/01/152039148/24a6e1e2c10ff1d98490085b279da8af_7624227727776840893.png",
-   "published_at": "2026-12-01T06:00:20+00:00",
-   "source": "米游社",
-   "category": "官方",
-   "official": true
   },
   {
    "id": "zzz-79878801",
@@ -1206,25 +1110,61 @@
    "official": true
   },
   {
-   "id": "zzz-79876687",
+   "id": "zzz-79876663",
    "game": "zzz",
-   "title": "《云绝区零》新增画质队列说明",
-   "summary": "3.4版本起，《云绝区零》将额外新增邦邦点【移动端画质队列】。 ▌「移动端画质」队列介绍 当绳匠在选择邦邦点队列时，可在原有队列（「PC原生画质」队列）的基础上，额外追加选择「移动端画质」",
-   "url": "https://www.miyoushe.com/zzz/article/79876687",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/01/378227984/4a9100ea504f34460040226d7d6b733f_2500343443953755017.png",
-   "published_at": "2026-12-01T03:00:50+00:00",
+   "title": "3.4版本企业微信专属优惠券上线！",
+   "summary": "绳匠们好！ 本次Z宝带来的，是3.4版本的绝区零企业微信专属优惠券！一起来看看吧！",
+   "url": "https://www.miyoushe.com/zzz/article/79876663",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/01/152039148/e1cbaffdbf812eb75fc9e084e28425f4_2282329942695783638.png",
+   "published_at": "2026-12-01T03:00:10+00:00",
    "source": "米游社",
    "category": "官方",
    "official": true
   },
   {
-   "id": "genshin-79868756",
+   "id": "bh2-79873565",
+   "game": "bh2",
+   "title": "回来瞅两眼，已经不会玩了喵",
+   "summary": "嗨嗨嗨忙着忙着就那么上班了，很久没玩这游戏了，大学时候好像就玩了一小段时间，配装啥的早就不知道怎么配了，和同事哈牛逼时候提到了就回来瞅两眼，还好大小号都还在 留着当个纪念吧，十周年了念想也结束了，二游很早之前就不玩了，氪金花钱太哈人了，不如直接玩买断制游戏，买断制游戏还是太权威了",
+   "url": "https://www.miyoushe.com/bh2/article/79873565",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/01/82099396/672da96ee1b57136c7c58286f5c7424c_8311808285763535460.jpg",
+   "published_at": "2026-12-01T01:26:48+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
+   "id": "hi3-79872761",
+   "game": "hi3",
+   "title": "我服了喂",
+   "summary": "谁发明的这玩意，破个盾给我破力竭了，无协同小V中间的恶之轮我都破不了，再加上手残打3次小v死3次 这时候就要有人问了，你怎么不抽协同小v了，哈哈跟我的武器全保底说去吧，我一个萌登，神之键还在命苦集齐中，水晶什么的，当然没有啦",
+   "url": "https://www.miyoushe.com/bh3/article/79872761",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/01/238107139/de2f9ab77b1b8c2e4fc4155b211bc9af_231039276543495006.jpg",
+   "published_at": "2026-12-01T00:51:17+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
+   "id": "genshin-79870324",
    "game": "genshin",
-   "title": "写作业写累了",
-   "summary": "奖励自己吃点好吃的",
-   "url": "https://www.miyoushe.com/ys/article/79868756",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/01/383941470/67b7e30129d5ec09abfde3ef1eafd9e5_2433774483537353741.jpg",
-   "published_at": "2026-11-30T16:50:32+00:00",
+   "title": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "summary": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "url": "https://www.miyoushe.com/ys/article/79870324",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/01/310567811/2261c74171b451a140f9652a033f1dd1_9041497334422997543.jpg",
+   "published_at": "2026-11-30T20:41:10+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
+   "id": "genshin-79870316",
+   "game": "genshin",
+   "title": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "summary": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "url": "https://www.miyoushe.com/ys/article/79870316",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/12/01/310567811/7d9a7fe5e91a59d15fee62b932416692_2225039746604104455.png",
+   "published_at": "2026-11-30T20:39:40+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
@@ -1278,6 +1218,18 @@
    "official": false
   },
   {
+   "id": "genshin-79864406",
+   "game": "genshin",
+   "title": "就是就是",
+   "summary": "求求上帝赐给我一个对象 不要老头",
+   "url": "https://www.miyoushe.com/ys/article/79864406",
+   "cover": "",
+   "published_at": "2026-11-30T13:47:10+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
    "id": "tot-79862157",
    "game": "tot",
    "title": "可观测宇宙内最崩溃的一集",
@@ -1285,18 +1237,6 @@
    "url": "https://www.miyoushe.com/wd/article/79862157",
    "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/30/282177618/10504a503f1780d3f9efc9f2e876a2a2_1075689553704680913.jpg",
    "published_at": "2026-11-30T11:33:18+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
-   "id": "bh2-79860722",
-   "game": "bh2",
-   "title": "关于小黑屋632半小时没了，国服70人直接蒸发",
-   "summary": "结算后一个一个服看的，国服和混服是别人发了图。 超过632的，最多407个。 国服：228/229（已知第230是632，第228是633） 混服：58（已知第59是632） B1：34 B2：33",
-   "url": "https://www.miyoushe.com/bh2/article/79860722",
-   "cover": "",
-   "published_at": "2026-11-30T09:54:59+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
@@ -1314,25 +1254,37 @@
    "official": true
   },
   {
-   "id": "hi3-79848592",
-   "game": "hi3",
-   "title": "氵",
-   "summary": "",
-   "url": "https://www.miyoushe.com/bh3/article/79848592",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/26/296141053/8c4084dc8e8db19bdebe8ea5a5e101bb_8585866555943826741.png",
-   "published_at": "2026-11-29T16:00:17+00:00",
+   "id": "genshin-79855387",
+   "game": "genshin",
+   "title": "本月收入",
+   "summary": "rt",
+   "url": "https://www.miyoushe.com/ys/article/79855387",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/30/370916673/64a27099babaf8058df6e1f24944231c_1591271755828071918.jpg",
+   "published_at": "2026-11-30T03:28:59+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
   },
   {
-   "id": "genshin-79844357",
+   "id": "genshin-79851284",
    "game": "genshin",
-   "title": "无标题",
-   "summary": "有人想玩痛苦号吗",
-   "url": "https://www.miyoushe.com/ys/article/79844357",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/29/352881613/4c2f18189b55445b16b7c877c6e46205_558170113297555729.jpg",
-   "published_at": "2026-11-29T12:23:35+00:00",
+   "title": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "summary": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "url": "https://www.miyoushe.com/ys/article/79851284",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/30/310567811/7d9a7fe5e91a59d15fee62b932416692_7256274948462336352.png",
+   "published_at": "2026-11-29T20:15:36+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
+   "id": "genshin-79851257",
+   "game": "genshin",
+   "title": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "summary": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "url": "https://www.miyoushe.com/ys/article/79851257",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/30/310567811/2261c74171b451a140f9652a033f1dd1_6538919154695039038.jpg",
+   "published_at": "2026-11-29T20:04:57+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
@@ -1362,13 +1314,25 @@
    "official": false
   },
   {
-   "id": "hi3-79838770",
-   "game": "hi3",
-   "title": "特别演出大作战",
-   "summary": "深度体验 高分强度高 前期运气组羁绊 大部分都连败起家 道具选经验和经济 到7狂D换阵容 因为前几加经验多 升到7级后不用再生了 D牌 提质量 会自动到八级 （大概二十几血量 开始启动 有一次失败容错 这种情况大概都是6级或7级 保住分最重要） 费脑子都在启动前 启动后卡30D牌",
-   "url": "https://www.miyoushe.com/bh3/article/79838770",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/29/358761294/2bc6a898aca0e317f470d72246b13e6e_5320406440589839552.jpg",
-   "published_at": "2026-11-29T06:22:22+00:00",
+   "id": "genshin-79838026",
+   "game": "genshin",
+   "title": "多一个，手慢无`⎚⩊⎚´ ﾉｼﾞ",
+   "summary": "",
+   "url": "https://www.miyoushe.com/ys/article/79838026",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/29/317249949/726ed26a141ac06ae76b4571722a1cf4_8419537921759474250.jpg",
+   "published_at": "2026-11-29T05:39:22+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
+   "id": "bh2-79827376",
+   "game": "bh2",
+   "title": "投了，这期没我。",
+   "summary": "已被五五分流。 这边也打完了。 卷子简单是大家都简单，中间忘了后面忘了。 有一说一，这套喷雾算到顶了吗，怎么感觉还是有点软。",
+   "url": "https://www.miyoushe.com/bh2/article/79827376",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/28/312891799/011cea799ae342b6c58e983edccbaff6_1430869973441096367.jpg",
+   "published_at": "2026-11-28T14:44:49+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
@@ -1386,18 +1350,6 @@
    "official": false
   },
   {
-   "id": "zzz-79816837",
-   "game": "zzz",
-   "title": "《绝区零》挽昼EP | Triple Threat",
-   "summary": "或许，在某个与我们相似、却又截然不同的世界里—— 「小德蕾，今天晚饭吃什么？今天可把我累坏了！」 「嗯~奶油炖西兰花！」 「怎么又是西兰花？任务顺利完成了，难道不该庆祝一下吗？」 「林德薇恩，我记",
-   "url": "https://www.miyoushe.com/zzz/article/79816837",
-   "cover": "",
-   "published_at": "2026-11-28T04:00:13+00:00",
-   "source": "米游社",
-   "category": "官方",
-   "official": true
-  },
-  {
    "id": "yystv-abb9a611e87a06cb",
    "game": "yystv",
    "title": "200余款游戏齐聚！12月18日，来上海逛2026星图游戏嘉年华",
@@ -1407,6 +1359,42 @@
    "published_at": "2026-11-28T03:40:00+00:00",
    "source": "游研社",
    "category": "资讯",
+   "official": false
+  },
+  {
+   "id": "genshin-79812278",
+   "game": "genshin",
+   "title": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "summary": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "url": "https://www.miyoushe.com/ys/article/79812278",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/28/310567811/04d3e3f6bcae8abd6a6ba9f9db727125_6878931072144761158.jpg",
+   "published_at": "2026-11-27T20:02:37+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
+   "id": "genshin-79812261",
+   "game": "genshin",
+   "title": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "summary": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "url": "https://www.miyoushe.com/ys/article/79812261",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/28/310567811/2261c74171b451a140f9652a033f1dd1_8988683705116450552.jpg",
+   "published_at": "2026-11-27T20:00:43+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
+   "id": "hi3-79809751",
+   "game": "hi3",
+   "title": "ss小薇ss¹薇s0¹寻s0²科轻取官服红莲愿之芽812分",
+   "summary": "大家好呀，这里是残月 这次带来的是超弦空间官服563扰动红莲坚阵天BOSS愿之芽的流程 配置 薇塔ss+1面板1656 神寻s0+1面板1570 龙",
+   "url": "https://www.miyoushe.com/bh3/article/79809751",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/27/11956740/b8e5f54b1c704787a93c17755f46a89b_5302932974121682035.jpg",
+   "published_at": "2026-11-27T16:06:11+00:00",
+   "source": "米游社",
+   "category": "社区",
    "official": false
   },
   {
@@ -1422,13 +1410,13 @@
    "official": false
   },
   {
-   "id": "tot-79803542",
-   "game": "tot",
-   "title": "翻到了左然学长的学生证",
-   "summary": "依旧是新刊相关",
-   "url": "https://www.miyoushe.com/wd/article/79803542",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/27/276883105/fe79ad0bb9f2defb02840f30b8b12ab8_5245853876321234573.jpg",
-   "published_at": "2026-11-27T10:30:29+00:00",
+   "id": "hi3-79808104",
+   "game": "hi3",
+   "title": "【恋爱/琪/舰】山海赴平生——第二十一章 四季皆有你",
+   "summary": "第二十一章 四季皆有你 春有百花秋有月，夏有凉风冬有雪。 四季更迭，寒来暑往，只要身边是你，就是最好的时光。 念念一天天长大。 从牙牙学语，到蹒跚学步，再到背着小书包去上学。 日子过得飞快，像是指缝",
+   "url": "https://www.miyoushe.com/bh3/article/79808104",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/27/379943937/314c24a9415ca7a6e5f38b0a58afb363_4413220295734190121.jpg",
+   "published_at": "2026-11-27T15:00:15+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
@@ -1458,6 +1446,18 @@
    "official": false
   },
   {
+   "id": "genshin-79779403",
+   "game": "genshin",
+   "title": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "summary": "求评论求点赞求收藏！！！谢谢各位大佬！！！",
+   "url": "https://www.miyoushe.com/ys/article/79779403",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/26/310567811/2fdd4a201be4dea83eeffa74f84ac2ec_585396806742851935.jpg",
+   "published_at": "2026-11-25T20:09:38+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
    "id": "hi3-79776729",
    "game": "hi3",
    "title": "相遇♪回忆玩具小屋100级达成",
@@ -1482,6 +1482,18 @@
    "official": false
   },
   {
+   "id": "zzz-79771741",
+   "game": "zzz",
+   "title": "《绝区零》2026 FES＆ZLIVE 入场须知",
+   "summary": "绝区零FES开幕在即，米仔也给大家带来了一些额外信息补充~ 【FES入场信息】 FES开展时间：每日7:30-16:30 快速入场券入场时间：每日7:30 普通入场券入场时间：每日8:3",
+   "url": "https://www.miyoushe.com/zzz/article/79771741",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/25/152039148/4e5fb677e199db5e896c1375b3f7ba11_6282836792974152196.png",
+   "published_at": "2026-11-25T11:00:13+00:00",
+   "source": "米游社",
+   "category": "官方",
+   "official": true
+  },
+  {
    "id": "zzz-79767277",
    "game": "zzz",
    "title": "【有奖活动】Random Play会员册丨挽昼",
@@ -1494,25 +1506,25 @@
    "official": true
   },
   {
-   "id": "zzz-79766484",
-   "game": "zzz",
-   "title": "《绝区零》挽昼角色展示 | 日陨之前",
-   "summary": "就好像那如此沉重的太阳，替她宣判了命运。 艾尔妲·挽昼CV 中：张若瑜 日：大原沙耶香 林德薇恩·挽昼CV 中：张若瑜 日：大原沙耶香 德蕾琪娜·挽昼CV 中：张若瑜 日：大原沙耶香",
-   "url": "https://www.miyoushe.com/zzz/article/79766484",
-   "cover": "",
-   "published_at": "2026-11-25T04:01:11+00:00",
+   "id": "hsr-79753652",
+   "game": "hsr",
+   "title": "「真珠」角色绘画征集活动获奖名单",
+   "summary": "开拓者好呜~ 「真珠」角色绘画征集活动的获奖名单正式出炉！快来和呜呜一起来看看吧~ >>点击前往活动页面<< ※本帖内图片可能会有部分压缩，开拓者可前往作品原帖查看原图呜~ ==一等",
+   "url": "https://www.miyoushe.com/hsr/article/79753652",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/24/288909601/779942c69e31be521767711ed1b9f92f_993046653244372790.jpg",
+   "published_at": "2026-11-24T11:00:22+00:00",
    "source": "米游社",
    "category": "官方",
    "official": true
   },
   {
-   "id": "genshin-79753059",
-   "game": "genshin",
-   "title": "还是选择了兹白，放弃女皇了",
-   "summary": "真的很喜欢兹白，本来想着不补了，看着抽卡界面的兹白，真的好好看，还是没忍住，还是很幸运的，100抽直接两只补到2命了，算垫的就是120抽，好像都是60多抽出的 下版本卡池我是优先达妮卡的，也是比较喜欢达妮卡一些，所以女皇可能抽不出来了，没事的，木偶奥黛塔达妮卡三个人队伍打N5够用",
-   "url": "https://www.miyoushe.com/ys/article/79753059",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/24/455293664/336f50571dba2d6b36e130c4377c2174_946644161887357527.jpg",
-   "published_at": "2026-11-24T10:29:09+00:00",
+   "id": "bh2-79749925",
+   "game": "bh2",
+   "title": "小补一点分",
+   "summary": "这分肯定够了， 预测一下守门 保守一点5+7+8+16+20=57573 激进一点5+7+8+16+19=57588 感觉就在这左右1s 5+7很好出， sp3的7感觉打起来还是要注意点细节",
+   "url": "https://www.miyoushe.com/bh2/article/79749925",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/24/4851975/281f68470452d68d0e8736db4eef4124_2406546336647765274.png",
+   "published_at": "2026-11-24T06:13:39+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
@@ -1525,18 +1537,6 @@
    "url": "https://www.miyoushe.com/wd/article/79736604",
    "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/23/288211875/579a2128eab63f6880a03488cf485879_3091608446624983941.jpg",
    "published_at": "2026-11-23T10:52:37+00:00",
-   "source": "米游社",
-   "category": "社区",
-   "official": false
-  },
-  {
-   "id": "bh2-79728294",
-   "game": "bh2",
-   "title": "刷不到木马",
-   "summary": "QAQ要是结束之前都没有出木马还害我没有拿到实物挂小黄🐟我就跟你急，qhy",
-   "url": "https://www.miyoushe.com/bh2/article/79728294",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/23/192080023/728843d18fd64cf44d2197f7b12939ae_4849248328680178404.jpg",
-   "published_at": "2026-11-23T00:05:20+00:00",
    "source": "米游社",
    "category": "社区",
    "official": false
@@ -1578,13 +1578,13 @@
    "official": true
   },
   {
-   "id": "zzz-79678537",
+   "id": "zzz-79694624",
    "game": "zzz",
-   "title": "《绝区零》3.4版本「长日终尽」前瞻讨论活动开启",
-   "summary": "绳匠们好呀~《绝区零》3.4 版本「长日终尽」将于2026年12月2日正式上线！ >>点击观看《绝区零》3.4 版本「长日终尽」<< 米仔还为绳匠们准备了礼物哦，快来参与前瞻讨论活动，",
-   "url": "https://www.miyoushe.com/zzz/article/79678537",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/20/152039149/08ae8478851efc3ec84ee05f43519e6b_2012863801585932720.png",
-   "published_at": "2026-11-20T10:30:09+00:00",
+   "title": "养成指南上新丨挽昼&知更鸟养成材料预告",
+   "summary": "想要提前准备挽昼&知更鸟养成材料的绳匠们注意啦： 前往养成指南，使用养成材料计算功能，可以提前了解挽昼&知更鸟所需养成材料的类型和总量，以及还需获取的数量。 >>>一键前往养成指南嗯呢<<<",
+   "url": "https://www.miyoushe.com/zzz/article/79694624",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/20/152039148/93f0ea8d380d96a65b4438066f738a30_1204876260405038485.png",
+   "published_at": "2026-11-21T05:00:12+00:00",
    "source": "米游社",
    "category": "官方",
    "official": true
@@ -1638,13 +1638,13 @@
    "official": false
   },
   {
-   "id": "hsr-79560380",
+   "id": "hsr-79582592",
    "game": "hsr",
-   "title": "欢迎来到乐园 | 来自点星船的邀请函",
-   "summary": "社长大人！黑心社长寄来了请柬，说是要邀请全报社的狸猫都去参观点星船呶~ 狸猫们已经洗得香喷喷，就等社长大人发话呶！",
-   "url": "https://www.miyoushe.com/hsr/article/79560380",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/13/288909600/125cfdc66f7c19563d01e73d5a5c24c2_2215274060453359755.jpg",
-   "published_at": "2026-11-14T04:00:13+00:00",
+   "title": "绒绒号番外剧场最终回：模糊二维马真面目",
+   "summary": "《苍天航路绒绒号》最终回——「模糊二维马真面目…」 「真是被看扁了呢~」",
+   "url": "https://www.miyoushe.com/hsr/article/79582592",
+   "cover": "",
+   "published_at": "2026-11-15T04:00:13+00:00",
    "source": "米游社",
    "category": "官方",
    "official": true
@@ -1746,13 +1746,25 @@
    "official": true
   },
   {
-   "id": "hsr-79468685",
+   "id": "hsr-79488214",
    "game": "hsr",
-   "title": "您有一份「模糊二维马」的遗产请查收（备注：不动产）",
-   "summary": "让《苍天航路绒绒号》烂尾？抱歉，最富责任心的伟大漫画家「模糊二维马」非但做不到，还要画出个美食剧场版！ 她给你留下了一笔亟待继承的遗产，想要得到它，就得先完成这篇旷世奇作，不过，「画」漫画",
-   "url": "https://www.miyoushe.com/hsr/article/79468685",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/09/288909600/d9cf3dac85ec0528ee10fff21d506228_1717106008047241111.png",
-   "published_at": "2026-11-10T06:00:10+00:00",
+   "title": "动画短片：「月下的欢快葬礼」",
+   "summary": "遥遥致意，远道而来的客人， 「何不尝试，再次开始一场游戏，再次品味其中痛苦，再次为其无情而颤动，再次在内心的地狱徘徊，往返多次，然后你终将会将这游戏玩得更好，也终将学会笑。」 不欢迎你的，阿哈",
+   "url": "https://www.miyoushe.com/hsr/article/79488214",
+   "cover": "",
+   "published_at": "2026-11-11T04:00:12+00:00",
+   "source": "米游社",
+   "category": "官方",
+   "official": true
+  },
+  {
+   "id": "hsr-79467095",
+   "game": "hsr",
+   "title": "走近星穹：「货币战争•入画奇航」特别节目",
+   "summary": "号外号外！「苍天航路绒绒号」即将与「货币战争」展开深度合作！ 绒绒号伙伴强势加入「货币战争」，搭配全新「主角光环」与全新调整的角色、装备与羁绊，带来全新的游玩体验！ 欲知更多详情，还请关注本期的《走近",
+   "url": "https://www.miyoushe.com/hsr/article/79467095",
+   "cover": "",
+   "published_at": "2026-11-10T04:00:17+00:00",
    "source": "米游社",
    "category": "官方",
    "official": true
@@ -1830,6 +1842,18 @@
    "official": true
   },
   {
+   "id": "hsr-79379485",
+   "game": "hsr",
+   "title": "恢复色彩的魔术 | 星穹铁道公益第三卷",
+   "summary": "马老师发现了一幅失去色彩、用普通颜料难以上色的画。 她用恢复魔术，找到了灰白世界的其中一种可能性…… 「有些时候，颜色会暂时躲起来。没关系，它们不是消失了；慢一点、再慢一点，总会有重新被",
+   "url": "https://www.miyoushe.com/hsr/article/79379485",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/11/06/288909600/d3961f338c0963a2053abbc9683a8755_7592702489600579087.png",
+   "published_at": "2026-11-06T05:00:13+00:00",
+   "source": "米游社",
+   "category": "官方",
+   "official": true
+  },
+  {
    "id": "wuwa-5699",
    "game": "wuwa",
    "title": "《鸣潮》服饰PV | 月沉霜",
@@ -1854,18 +1878,6 @@
    "official": true
   },
   {
-   "id": "hsr-79327798",
-   "game": "hsr",
-   "title": "即兴巡演PV：「当阿哈来敲门」",
-   "summary": "假如生活欺骗了你，不要悲伤，不要心急—— 在每一个沮丧的时刻，阿哈都在注视着你。 中文CV： 星神★阿哈——子音",
-   "url": "https://www.miyoushe.com/hsr/article/79327798",
-   "cover": "",
-   "published_at": "2026-11-04T04:00:13+00:00",
-   "source": "米游社",
-   "category": "官方",
-   "official": true
-  },
-  {
    "id": "tot-79176019",
    "game": "tot",
    "title": "Halloween",
@@ -1876,6 +1888,30 @@
    "source": "米游社",
    "category": "社区",
    "official": false
+  },
+  {
+   "id": "tot-79137802",
+   "game": "tot",
+   "title": "无标题",
+   "summary": "",
+   "url": "https://www.miyoushe.com/wd/article/79137802",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/10/26/107240632/d22ed7e9fb480f4ca0dd877e5288254a_6435815078418069553.jpg",
+   "published_at": "2026-10-25T23:22:37+00:00",
+   "source": "米游社",
+   "category": "社区",
+   "official": false
+  },
+  {
+   "id": "hsr-79023068",
+   "game": "hsr",
+   "title": "【工具更新】「虚构叙事•取象为文」阵容推荐现已更新",
+   "summary": "开拓者好呜，「虚构叙事•取象为文」已经开启，「阵容推荐」工具也迎来了相应的更新。 开拓者可以前往「阵容推荐」查找合适的阵容配队攻略或上传自己的独家阵容，快来使用吧~ >>点击使用【阵容推荐",
+   "url": "https://www.miyoushe.com/hsr/article/79023068",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/10/19/288909601/4fee7fc0921135a529f24cc10ad6e021_4533136655332641572.png",
+   "published_at": "2026-10-20T05:00:13+00:00",
+   "source": "米游社",
+   "category": "官方",
+   "official": true
   },
   {
    "id": "wuwa-5655",
@@ -2034,18 +2070,6 @@
    "official": true
   },
   {
-   "id": "hsr-76315230",
-   "game": "hsr",
-   "title": "【转发抽奖】4.4版本「鸣笛于归寂之时」前瞻特别节目预告",
-   "summary": "《崩坏：星穹铁道》4.4版本「鸣笛于归寂之时」前瞻特别节目将于2026年7月3日 19:30正式播出。 「领航者绘出通往末日的航图。哀切的鸣笛响彻，唯有开拓之人才能寻得跨越死境的生路…",
-   "url": "https://www.miyoushe.com/hsr/article/76315230",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/06/29/288909600/06658adb4a71f13165f4aae47654dd9e_8593085306703522830.jpg",
-   "published_at": "2026-06-29T10:00:13+00:00",
-   "source": "米游社",
-   "category": "官方",
-   "official": true
-  },
-  {
    "id": "tot-75932772",
    "game": "tot",
    "title": "狂沙咪咪",
@@ -2058,16 +2082,16 @@
    "official": false
   },
   {
-   "id": "genshin-75257835",
-   "game": "genshin",
-   "title": "悄悄告诉你哦",
-   "summary": "无论说什么都会给你点赞回复哦（不包括被折叠的，打广告的，开隐私保护的）",
-   "url": "https://www.miyoushe.com/ys/article/75257835",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2026/05/11/367645865/e63aed24aad305406c78ce1d1029df73_4603868643422965632.jpg",
-   "published_at": "2026-05-10T16:03:00+00:00",
+   "id": "hsr-74801006",
+   "game": "hsr",
+   "title": "帕姆展览馆 | 表情包第27弹上线！",
+   "summary": "纵情狂欢吧，在月亮也开口说话的都市。 你执意追寻的，究竟是什么样的愿望？ 《崩坏：星穹铁道》表情包第27弹上线！",
+   "url": "https://www.miyoushe.com/hsr/article/74801006",
+   "cover": "https://upload-bbs.miyoushe.com/upload/2026/04/21/288909600/8b662cffea07d6371061a41c361fd0e8_1437357255230400323.jpg",
+   "published_at": "2026-04-22T04:00:15+00:00",
    "source": "米游社",
-   "category": "社区",
-   "official": false
+   "category": "官方",
+   "official": true
   },
   {
    "id": "bh2-74179215",
@@ -2080,30 +2104,6 @@
    "source": "米游社",
    "category": "社区",
    "official": false
-  },
-  {
-   "id": "hsr-70688050",
-   "game": "hsr",
-   "title": "「丹恒•腾荒」角色绘画征集活动获奖名单",
-   "summary": "开拓者好呜~ 《崩坏：星穹铁道》「丹恒•腾荒」角色绘画征集活动的获奖名单正式出炉！快来和呜呜一起来看看吧~ >>点击前往活动页面<< ※幸运奖由于获奖人数较多，可在活动页面查看。 ※本帖",
-   "url": "https://www.miyoushe.com/hsr/article/70688050",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2025/11/17/288909601/18bc4d0a85897260631d8ce379ebe474_8033252898879516316.png",
-   "published_at": "2025-11-17T10:00:18+00:00",
-   "source": "米游社",
-   "category": "官方",
-   "official": true
-  },
-  {
-   "id": "hsr-63634183",
-   "game": "hsr",
-   "title": "「万敌」主题绘画征集活动获奖名单",
-   "summary": "开拓者好呜~ 《崩坏：星穹铁道》「万敌」主题绘画征集活动的获奖名单正式出炉！快来和呜呜一起来看看吧~ ※本帖内图片可能会有部分压缩，开拓者可前往作品原帖查看原图呜~ ==弑神登神==",
-   "url": "https://www.miyoushe.com/hsr/article/63634183",
-   "cover": "https://upload-bbs.miyoushe.com/upload/2025/04/17/288909601/fcc48b33d833c792838a46fe4391ff49_5318720100641621844.png",
-   "published_at": "2025-04-17T10:00:20+00:00",
-   "source": "米游社",
-   "category": "官方",
-   "official": true
   }
  ],
  "sources": {
